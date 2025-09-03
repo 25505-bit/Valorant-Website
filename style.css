@@ -1,36 +1,63 @@
-* {
-  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif ;
-}
 
-img{
-    width: 100%;
-}
-.hero-image{
-    background-image: url("./images/scotland-1987599_1280.jpg");
-    height: 352px;
-    background-position: center;
-    background-repeat: no-repeat;
+
+
+
+body {
+   
+    background-image: url('images/back2.jpeg');
+    
     background-size: cover;
+    background-position: center;
+ 
+   
+    font-family: "Orbitron", sans-serif;
+    margin: 0;
+   
 }
 
-.hero-image{
-    color: whitesmoke;
-    position: absolute;
+
+h1 {
+    font-size: 50px;      
+    color: white;         
     text-align: center;
-    top: 180px;
+}
+
+
+.agent-container {
+    display: grid;        /* 页面是网格布局 */
+
+    grid-template-columns: 1fr 1fr 1fr;      /* 均等三列 */
+    
+    gap: 20px;
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;       /* 外部间距 */
+}
+
+
+.agent-card {
+
+    background-color: rgba(0, 0, 0, 0.6);
+  
+    padding: 15px;         /* 图片和卡片内部间距 */
+  
+    border-radius: 10px;
+  
+    text-align: center;
+ 
+    color: white;
+}
+
+.agent-card img {
+  
+    max-width: 100%;
+}
+
+.logo{
+    height: 200px;
     width: 100%;
-    font-size: 4rem;
-}
+    object-fit: cover;
+    object-position: center;
+    
 
-.two-column{
-    display: grid;
-    grid-template-columns:1fr 3fr ;
-    gap: 50px;
-    width: 80%;
-    margin: auto;
-    margin-top: 40px;
-}
-
-.info{
-    font-size: 1.25em;
 }
